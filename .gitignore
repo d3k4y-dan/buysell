@@ -1,0 +1,5 @@
+.env
+backend/target/
+backend/uploads/
+app/build/
+app/.dart_tool/
